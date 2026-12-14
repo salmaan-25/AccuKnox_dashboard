@@ -385,7 +385,7 @@ function AddWidgetDrawer({
           bgcolor: 'background.paper',
           display: 'flex',
           alignItems: 'center',
-          justifyContent: 'flex-end',
+          justifyContent: 'flex-start',
           gap: 1.5,
           flexShrink: 0,
         }}
