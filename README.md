@@ -98,4 +98,5 @@ Dashboard changes are persisted under the `persist:cnapp-dashboard-v2` key in br
 
 ## Live Deployment
 
-- **Netlify URL:** `https://accuknox-dashboardclone.netlify.app/`
+- **Netlify URL:** [![Live Demo](https://shields.io)](https://accuknox-dashboardclone.netlify.app/)
+
