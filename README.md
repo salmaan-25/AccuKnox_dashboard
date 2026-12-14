@@ -1,4 +1,4 @@
-# CNAPP Dynamic Widget Dashboard
+# CNAPP Dynamic Widget Dashboard ([![Dashboard Live Demo](https://shields.io)](https://accuknox-dashboardclone.netlify.app/))
 
 A responsive frontend dashboard built with React, Material UI (MUI), Redux Toolkit, and `redux-persist`. Users can dynamically browse categorized widgets, search across all categories, remove widgets from cards or via the management drawer, create custom widgets, and persist changes locally in `localStorage`.
 
